@@ -1,0 +1,146 @@
+@import url('https://fonts.googleapis.com/css2?family=Caprasimo&display=swap');
+body{
+    background-image:url(/CSS/Wallpaper/backgroung.webp);
+    background-size: cover;
+}
+li {
+  font-family: 'Courier New', Courier, monospace;
+  font-size: 70px;
+  font-style: italic;
+  color: aliceblue;
+}
+
+.first{
+    width: 50%;
+    height: 1750px;
+    border-radius: 500px 0px 500px 0px;
+    border: 4px solid #d6d642;
+    background-image: url(/CSS/Wallpaper/ride.jpg);
+    background-size: cover;
+}
+.second{
+    width: 50%;
+    height: 1750px;
+    border-radius: 500px 0px 500px 0px;
+    border: 4px solid #d6d642;
+    background-image: url(/CSS/Wallpaper/himalayan.webp);
+    background-size:contain;
+
+}
+.third{
+    width: 50%;
+    height: 1750px;
+    border-radius: 500px 0px 500px 0px;
+    border: 4px solid #d6d642;
+    background-image: url(/CSS/Wallpaper/thar.webp);
+    background-size: cover;
+}
+.four{
+    width: 50%;
+    height: 1750px;
+    border-radius: 500px 0px 500px 0px;
+    border: 4px solid #d6d642;
+    background-image: url(/CSS/Wallpaper/contessa.jpg);
+    background-size:contain;
+}
+.five{
+    width: 50%;
+    height: 1750px;
+    border-radius: 500px 0px 500px 0px;
+    border: 4px solid #d6d642;
+    background-image: url(/CSS/Wallpaper/food.jpg);
+    background-size:cover;
+}
+.six{
+    width: 50%;
+    height: 1750px;
+    border-radius: 500px 0px 500px 0px;
+    border: 4px solid #d6d642;
+    background-image: url(/CSS/Wallpaper/punjab\ food.jpg);
+    background-size:cover;
+}
+.Seven{
+    width: 50%;
+    height: 1750px;
+    border-radius: 500px 0px 500px 0px;
+    border: 4px solid #d6d642;
+    background-image: url(/CSS/Wallpaper/tamil.jpg);
+    background-size:cover;
+}
+.Eigth{
+    width: 50%;
+    height: 1750px;
+    border-radius: 500px 0px 500px 0px;
+    border: 4px solid #d6d642;
+    background-image: url(/CSS/Wallpaper/ladak.webp);
+    background-size:cover;
+}
+.Nine{
+    width: 50%;
+    height: 1750px;
+    border-radius: 500px 0px 500px 0px;
+    border: 4px solid #d6d642;
+    background-image: url(/CSS/Wallpaper/katmandu.jpg);
+    background-size:cover;
+}
+.Ten{
+    width: 50%;
+    height: 1750px;
+    border-radius: 500px 0px 500px 0px;
+    border: 4px solid #d6d642;
+    background-image: url(/CSS/Wallpaper/butan.webp);
+    background-size:cover;
+}
+.Ele{
+    width: 50%;
+    height: 1750px;
+    border-radius: 500px 0px 500px 0px;
+    border: 4px solid #d6d642;
+    background-image: url(/CSS/Wallpaper/ladak.webp);
+    background-size:cover;
+}
+.twe{
+    width: 50%;
+    height: 1750px;
+    border-radius: 500px 0px 500px 0px;
+    border: 4px solid #d6d642;
+    background-image: url(/CSS/Wallpaper/katmandu.jpg);
+    background-size:cover;
+}
+.Thir{
+    width: 50%;
+    height: 1750px;
+    border-radius: 500px 0px 500px 0px;
+    border: 4px solid #d6d642;
+    background-image: url(/CSS/Wallpaper/butan.webp);
+    background-size:cover;
+}
+.fou{
+    width: 50%;
+    height: 1750px;
+    border-radius: 500px 0px 500px 0px;
+    border: 4px solid #d6d642;
+    background-image: url(/CSS/Wallpaper/ladak.webp);
+    background-size:cover;
+}
+.fif{
+    width: 50%;
+    height: 1750px;
+    border-radius: 500px 0px 500px 0px;
+    border: 4px solid #d6d642;
+    background-image: url(/CSS/Wallpaper/katmandu.jpg);
+    background-size:cover;
+}
+.si{
+    width: 50%;
+    height: 1750px;
+    border-radius: 500px 0px 500px 0px;
+    border: 4px solid #d6d642;
+    background-image: url(/CSS/Wallpaper/butan.webp);
+    background-size:cover;
+}
+*{
+    font-size:2em;
+    font-family: "Caprasimo", serif;
+    color: whitesmoke;
+}
